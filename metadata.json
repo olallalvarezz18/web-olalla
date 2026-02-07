@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Centro Deportivo Álvarez este ",
+  "description": "La plataforma definitiva del Centro Deportivo Álvarez: Reservas, Monitores, Instalaciones, Blog y Asistente IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
